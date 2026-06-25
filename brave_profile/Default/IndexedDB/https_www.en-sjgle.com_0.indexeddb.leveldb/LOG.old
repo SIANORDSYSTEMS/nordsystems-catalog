@@ -1,0 +1,14 @@
+2026/06/16-16:48:00.476 7788 Reusing MANIFEST C:\Users\Nord Systems\Desktop\Sjgle Scraper\brave_profile\Default\IndexedDB\https_www.en-sjgle.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/16-16:48:00.477 7788 Recovering log #1738
+2026/06/16-16:48:00.477 7788 Reusing old log C:\Users\Nord Systems\Desktop\Sjgle Scraper\brave_profile\Default\IndexedDB\https_www.en-sjgle.com_0.indexeddb.leveldb/001738.log 
+2026/06/16-16:48:00.477 7788 Delete type=2 #1736
+2026/06/16-16:48:00.482 5618 Level-0 table #1743: started
+2026/06/16-16:48:00.483 5618 Level-0 table #1743: 1082 bytes OK
+2026/06/16-16:48:00.484 5618 Delete type=0 #1738
+2026/06/16-16:48:00.485 7788 Manual compaction at level-0 from ' \xcd\x02\x00\x00\x00' @ 72057594037927935 : 1 .. ' \xce\x02\x00\x00\x00' @ 0 : 0; will stop at ' \xcd\x02\x00\x00\xc8\x04\x00d\x00a\x00t\x00a' @ 45846 : 1
+2026/06/16-16:48:00.485 7788 Compacting 1@0 + 1@1 files
+2026/06/16-16:48:00.486 7788 Generated table #1744@0: 4 keys, 252 bytes
+2026/06/16-16:48:00.486 7788 Compacted 1@0 + 1@1 files => 252 bytes
+2026/06/16-16:48:00.486 7788 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/16-16:48:00.487 7788 Delete type=2 #1743
+2026/06/16-16:48:00.487 7788 Manual compaction at level-0 from ' \xcd\x02\x00\x00\xc8\x04\x00d\x00a\x00t\x00a' @ 45846 : 1 .. ' \xce\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
